@@ -1,6 +1,6 @@
 # FLUTTER-APP1
 
-Primera aplicación básica creada con **Flutter** y **Dart** desde **Visual Studio Code** (sin necesidad de tener Android Studio instalado), mostrando el texto `"hola soy pablo"` centrado en pantalla y probada en el navegador.
+Primera aplicación básica creada con **Flutter** y **Dart** desde **Visual Studio Code**, mostrando el texto `"hola soy pablo"` centrado en pantalla y probada en el navegador.
 
 ## Qué hace la aplicación (`lib/main.dart`)
 
